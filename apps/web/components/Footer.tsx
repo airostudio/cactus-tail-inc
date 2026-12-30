@@ -1,0 +1,75 @@
+import Link from "next/link";
+import { Logo } from "@/components/Logo";
+
+export interface NavCategory {
+  handle: string;
+  name: string;
+}
+
+const staticColumns = [
+  {
+    title: "Support",
+    links: [
+      { label: "Contact & Support", href: "/account/support" },
+      { label: "Returns & Refunds", href: "/legal/returns" },
+      { label: "Shipping & Delivery", href: "/legal/shipping" },
+      { label: "Care Assistant", href: "/care" },
+      { label: "Compare Products", href: "/compare" },
+    ],
+  },
+  {
+    title: "About",
+    links: [
+      { label: "Our Story", href: "/about" },
+      { label: "The Mira Journal", href: "/journal" },
+      { label: "Terms & Conditions", href: "/legal/terms" },
+      { label: "Privacy Policy", href: "/legal/privacy" },
+      { label: "Product Finder", href: "/product-finder" },
+    ],
+  },
+];
+
+/**
+ * The Shop column lists only categories that have published products, supplied by the layout —
+ * an empty category is left out rather than linking customers to nothing.
+ */
+export default function Footer({ categories, freeShippingNote }: { categories: NavCategory[]; freeShippingNote?: string | null }) {
+  const columns = [
+    ...(categories.length > 0
+      ? [{ title: "Shop", links: categories.map((c) => ({ label: c.name, href: `/shop/${c.handle}` })) }]
+      : []),
+    ...staticColumns,
+  ];
+
+  return (
+    <footer className="border-t border-stone-200 bg-ink-950 text-warm-100 mt-24">
+      <div className="container-page py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <Logo className="mb-4 text-warm-50" markClassName="h-10 w-10" />
+          <p className="text-sm text-stone-400 leading-relaxed max-w-xs">A little bohemian. A little beautiful. Entirely you.</p>
+          <p className="font-serif italic text-warm-100 mt-3">Find your muse. Wear your story.</p>
+        </div>
+        {columns.map((col) => (
+          <div key={col.title}>
+            <p className="eyebrow text-stone-500 mb-4">{col.title}</p>
+            <ul className="space-y-3">
+              {col.links.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="text-sm text-stone-300 hover:text-warm-50 transition-colors">
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <div className="border-t border-ink-800">
+        <div className="container-page py-6 text-xs text-stone-500 flex flex-col sm:flex-row justify-between gap-2">
+          <p>© {new Date().getFullYear()} Mira &amp; Muse. All rights reserved.</p>
+          {freeShippingNote && <p>{freeShippingNote}</p>}
+        </div>
+      </div>
+    </footer>
+  );
+}
