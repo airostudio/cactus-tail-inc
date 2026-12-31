@@ -11,8 +11,8 @@ export interface HeroBanner {
 }
 
 const FALLBACK_HERO: Omit<HeroBanner, "id"> = {
-  headline: "Warm Sand, Salt Air, Slow Days",
-  body: "Boho surf-culture apparel and accessories — woven, hand-dyed and built for barefoot mornings.",
+  headline: "Loud by Nature",
+  body: "Rock menswear and accessories: leather, black denim, band tees and hardware.",
   primaryCta: { label: "Shop New Arrivals", href: "/shop/new-arrivals" },
   secondaryCta: { label: "Shop All", href: "/shop" },
 };

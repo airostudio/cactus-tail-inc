@@ -23,23 +23,7 @@ export default async function HomePage() {
   return (
     <div>
       <section className="relative h-[85vh] min-h-[560px] flex items-end overflow-hidden">
-        <HeroSlideshow />
-        <div className="absolute inset-0 bg-gradient-to-t from-ink-950/90 via-ink-950/20 to-transparent" />
-        <div className="container-page relative pb-16 sm:pb-24 text-warm-50">
-          <p className="eyebrow text-stone-300 mb-4">Cactus Tail Inc</p>
-          <h1 className="font-serif text-5xl sm:text-7xl leading-[1.05] max-w-2xl">{heroBanner.headline}</h1>
-          <p className="mt-6 max-w-lg text-stone-200 text-base leading-relaxed">{heroBanner.body}</p>
-          <div className="mt-10 flex flex-wrap gap-4">
-            <Link href={heroBanner.primaryCta.href} className="btn-primary bg-warm-50 text-ink-950 hover:bg-stone-200">
-              {heroBanner.primaryCta.label}
-            </Link>
-            {heroBanner.secondaryCta && (
-              <Link href={heroBanner.secondaryCta.href} className="btn-secondary border-warm-50 text-warm-50 hover:bg-warm-50 hover:text-ink-950">
-                {heroBanner.secondaryCta.label}
-              </Link>
-            )}
-          </div>
-        </div>
+        <HeroSlideshow banner={heroBanner} />
       </section>
 
       <section className="container-page py-20 sm:py-28">
