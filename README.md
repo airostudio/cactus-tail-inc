@@ -1,6 +1,6 @@
 # Desert Rebels
 
-Storefront domain: [www.cactustail.com](https://www.cactustail.com). (The repository and the internal tenant slug `beach-footprints-demo` keep their original names — the slug is what `DEFAULT_TENANT_SLUG` points at.)
+Storefront domain: [www.shopdesertrebels.com](https://www.shopdesertrebels.com). (The repository and the internal tenant slug `beach-footprints-demo` keep their original names — the slug is what `DEFAULT_TENANT_SLUG` points at.)
 
 A rock menswear and accessories e-commerce platform, sourced via an AliExpress dropshipping pipeline. Desert Rebels is the **pilot store** for the [WebeseDrop dropshipping engine](https://github.com/airostudio/webesedrop), a store-agnostic dropshipping backend that any storefront platform can connect to; this app talks to it over REST + webhooks like any other connected store would, never through a shared database or shared code.
 
