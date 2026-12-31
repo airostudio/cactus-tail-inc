@@ -3,8 +3,8 @@ import Link from "next/link";
 import { getGuides } from "@/lib/data/guides";
 
 export const metadata: Metadata = {
-  title: "The Mira Journal",
-  description: "Stories of style, texture, travel and the art of living beautifully, from Mira & Muse.",
+  title: "The Cactus Tail Journal",
+  description: "Stories of style, texture, travel and the art of living beautifully, from Cactus Tail Inc.",
 };
 export const dynamic = "force-dynamic";
 
@@ -14,8 +14,8 @@ export default async function JournalPage() {
   return (
     <div className="container-page py-16 sm:py-20">
       <header className="max-w-2xl mb-14">
-        <p className="eyebrow mb-4">Mira &amp; Muse / Editorial</p>
-        <h1 className="font-serif text-5xl sm:text-6xl mb-5">The Mira Journal</h1>
+        <p className="eyebrow mb-4">Cactus Tail Inc / Editorial</p>
+        <h1 className="font-serif text-5xl sm:text-6xl mb-5">The Cactus Tail Journal</h1>
         <p className="text-lg text-stone-600 leading-relaxed">Stories of style, texture, travel and the art of living beautifully.</p>
       </header>
 

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Logo } from "@/components/Logo";
+import { LogoFull } from "@/components/Logo";
 
 export interface NavCategory {
   handle: string;
@@ -21,7 +21,7 @@ const staticColumns = [
     title: "About",
     links: [
       { label: "Our Story", href: "/about" },
-      { label: "The Mira Journal", href: "/journal" },
+      { label: "The Cactus Tail Journal", href: "/journal" },
       { label: "Terms & Conditions", href: "/legal/terms" },
       { label: "Privacy Policy", href: "/legal/privacy" },
       { label: "Product Finder", href: "/product-finder" },
@@ -45,7 +45,7 @@ export default function Footer({ categories, freeShippingNote }: { categories: N
     <footer className="border-t border-stone-200 bg-ink-950 text-warm-100 mt-24">
       <div className="container-page py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
         <div>
-          <Logo className="mb-4 text-warm-50" markClassName="h-10 w-10" />
+          <LogoFull light className="mb-5 h-40 w-auto" />
           <p className="text-sm text-stone-400 leading-relaxed max-w-xs">A little bohemian. A little beautiful. Entirely you.</p>
           <p className="font-serif italic text-warm-100 mt-3">Find your muse. Wear your story.</p>
         </div>
@@ -66,7 +66,7 @@ export default function Footer({ categories, freeShippingNote }: { categories: N
       </div>
       <div className="border-t border-ink-800">
         <div className="container-page py-6 text-xs text-stone-500 flex flex-col sm:flex-row justify-between gap-2">
-          <p>© {new Date().getFullYear()} Mira &amp; Muse. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Cactus Tail Inc. All rights reserved.</p>
           {freeShippingNote && <p>{freeShippingNote}</p>}
         </div>
       </div>

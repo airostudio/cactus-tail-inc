@@ -9,13 +9,13 @@ import { getFreeShippingNote } from "@/lib/data/settings";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Mira & Muse — A little bohemian. Entirely you.", template: "%s | Mira & Muse" },
+  title: { default: "Cactus Tail Inc — A little bohemian. Entirely you.", template: "%s | Cactus Tail Inc" },
   description: "A women's fashion boutique inspired by the coast: flowing dresses, relaxed silhouettes and beautiful textures. Find your muse. Wear your story.",
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
-    siteName: "Mira & Muse",
-    title: "Mira & Muse — A little bohemian. Entirely you.",
+    siteName: "Cactus Tail Inc",
+    title: "Cactus Tail Inc — A little bohemian. Entirely you.",
     description: "A women's fashion boutique inspired by the coast. Find your muse. Wear your story.",
   },
 };

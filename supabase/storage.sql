@@ -1,5 +1,5 @@
 -- ============================================================
--- Mira & Muse — Storage buckets
+-- Cactus Tail Inc — Storage buckets
 -- Run after supabase/schema.sql, e.g.:
 --   supabase db execute -f supabase/storage.sql
 -- ============================================================

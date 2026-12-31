@@ -2,7 +2,7 @@ import "server-only";
 import { readingMinutes } from "../markdown";
 import { db, getTenantId } from "./client";
 
-/** A story in The Mira Journal. Stored in blog_posts; `content` is Markdown (see lib/markdown.ts). */
+/** A story in The Cactus Tail Journal. Stored in blog_posts; `content` is Markdown (see lib/markdown.ts). */
 export interface Guide {
   slug: string;
   title: string;

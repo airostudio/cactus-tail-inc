@@ -26,7 +26,7 @@ export default async function HomePage() {
         <HeroSlideshow />
         <div className="absolute inset-0 bg-gradient-to-t from-ink-950/90 via-ink-950/20 to-transparent" />
         <div className="container-page relative pb-16 sm:pb-24 text-warm-50">
-          <p className="eyebrow text-stone-300 mb-4">Mira &amp; Muse</p>
+          <p className="eyebrow text-stone-300 mb-4">Cactus Tail Inc</p>
           <h1 className="font-serif text-5xl sm:text-7xl leading-[1.05] max-w-2xl">{heroBanner.headline}</h1>
           <p className="mt-6 max-w-lg text-stone-200 text-base leading-relaxed">{heroBanner.body}</p>
           <div className="mt-10 flex flex-wrap gap-4">
@@ -69,7 +69,7 @@ export default async function HomePage() {
       <section className="bg-ink-950 text-warm-50 py-24">
         <div className="container-page grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="eyebrow text-stone-400 mb-4">The Mira Journal</p>
+            <p className="eyebrow text-stone-400 mb-4">The Cactus Tail Journal</p>
             <h2 className="font-serif text-4xl mb-6 leading-tight">Stories of style, texture, travel and the art of living beautifully.</h2>
             <p className="text-stone-300 leading-relaxed mb-8 max-w-md">
               Capsule wardrobes, fabric know-how, garment care and packing for the coast — practical advice with an eye for the beautiful details.

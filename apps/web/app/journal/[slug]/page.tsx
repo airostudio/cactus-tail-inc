@@ -37,8 +37,8 @@ export default async function JournalStoryPage({ params }: Props) {
     datePublished: story.publishedAt,
     dateModified: story.updatedAt,
     mainEntityOfPage: `${SITE_URL}/journal/${story.slug}`,
-    author: { "@type": "Organization", name: "Mira & Muse" },
-    publisher: { "@type": "Organization", name: "Mira & Muse" },
+    author: { "@type": "Organization", name: "Cactus Tail Inc" },
+    publisher: { "@type": "Organization", name: "Cactus Tail Inc" },
   };
 
   return (
@@ -48,7 +48,7 @@ export default async function JournalStoryPage({ params }: Props) {
       <header className="max-w-2xl mx-auto text-center mb-14">
         <p className="eyebrow mb-5">
           <Link href="/journal" className="hover:text-ink-950">
-            The Mira Journal
+            The Cactus Tail Journal
           </Link>{" "}
           · {story.category}
         </p>

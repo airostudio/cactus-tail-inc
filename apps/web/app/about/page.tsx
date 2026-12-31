@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 // Written without claims about founders, manufacturing, certifications or company history — add
 // those here once they're established, not before.
-const STORY = `Somewhere between the freedom of the coastline and the romance of a life less ordinary, you'll find Mira & Muse.
+const STORY = `Somewhere between the freedom of the coastline and the romance of a life less ordinary, you'll find Cactus Tail Inc.
 
 A women's fashion boutique inspired by sun-drenched days, beautiful textures, creative spirits and the effortless confidence of dressing for yourself.
 
@@ -25,7 +25,7 @@ At its heart, it's an expression of individuality.
 
 A celebration of artistry, discovery, unconventional beauty and the freedom to choose your own path.
 
-Those are the foundations of Mira & Muse.
+Those are the foundations of Cactus Tail Inc.
 
 We love the relaxed elegance of coastal living. The character of natural textures. The romance of a beautiful print. The way a thoughtfully chosen garment can feel both effortless and extraordinary.
 
@@ -73,9 +73,9 @@ And that's what makes her our muse.
 
 ## More than a boutique
 
-Mira & Muse is also a place for ideas, inspiration and discovery.
+Cactus Tail Inc is also a place for ideas, inspiration and discovery.
 
-Through **[The Mira Journal](/journal)**, we explore the details that make fashion and everyday living more interesting.
+Through **[The Cactus Tail Journal](/journal)**, we explore the details that make fashion and everyday living more interesting.
 
 From understanding fabrics and caring for favourite garments to building a thoughtful wardrobe and discovering the art of effortless travel.
 
@@ -103,7 +103,7 @@ Travel somewhere new.
 
 And never underestimate the beauty of feeling comfortable in your own skin.
 
-**Mira & Muse is for the free-spirited, the quietly confident, the curious and the beautifully individual.**
+**Cactus Tail Inc is for the free-spirited, the quietly confident, the curious and the beautifully individual.**
 
 Rooted in bohemian freedom.
 
@@ -116,7 +116,7 @@ export default function AboutPage() {
     <div className="container-page py-16 sm:py-20">
       <header className="max-w-2xl mx-auto text-center mb-14">
         <p className="eyebrow mb-5">Our Story</p>
-        <h1 className="font-serif text-5xl sm:text-6xl mb-6">Mira &amp; Muse</h1>
+        <h1 className="font-serif text-5xl sm:text-6xl mb-6">Cactus Tail Inc</h1>
         <p className="font-serif italic text-xl sm:text-2xl text-stone-600">A little bohemian. A little beautiful. Entirely you.</p>
         <div className="mx-auto mt-10 h-px w-16 bg-accent" aria-hidden />
       </header>
@@ -124,7 +124,7 @@ export default function AboutPage() {
       <div className="max-w-2xl mx-auto text-[17px] leading-[1.8] text-stone-700">{renderMarkdown(STORY)}</div>
 
       <div className="max-w-2xl mx-auto mt-16 pt-10 border-t border-stone-200 text-center">
-        <p className="font-serif text-3xl mb-3">Welcome to Mira &amp; Muse.</p>
+        <p className="font-serif text-3xl mb-3">Welcome to Cactus Tail Inc.</p>
         <p className="font-serif italic text-xl text-stone-600 mb-10">Find your muse. Wear your story.</p>
         <div className="flex flex-wrap justify-center gap-3">
           <Link href="/shop" className="btn-primary">

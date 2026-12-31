@@ -25,7 +25,7 @@ describe("buildCaption", () => {
     expect(caption).toContain("High-Cut Triangle Bikini");
     expect(caption).toContain("$49.95");
     expect(caption).toContain("Shop now: https://www.shopmiramuse.com/product/high-cut-bikini");
-    expect(caption).toContain("#MiraAndMuse #Swim #DressesKimonos");
+    expect(caption).toContain("#CactusTailInc #Swim #DressesKimonos");
   });
 
   it("points Instagram at the bio link, since caption links aren't clickable there", () => {
