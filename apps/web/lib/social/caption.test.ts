@@ -7,7 +7,7 @@ const base = {
   priceCents: 4995,
   priceVaries: false,
   currency: "USD",
-  productUrl: "https://www.shopmiramuse.com/product/high-cut-bikini",
+  productUrl: "https://www.cactustail.com/product/high-cut-bikini",
   categoryNames: ["Swim", "Dresses & Kimonos"],
 };
 
@@ -24,14 +24,14 @@ describe("buildCaption", () => {
     const caption = buildCaption(base, "facebook");
     expect(caption).toContain("High-Cut Triangle Bikini");
     expect(caption).toContain("$49.95");
-    expect(caption).toContain("Shop now: https://www.shopmiramuse.com/product/high-cut-bikini");
+    expect(caption).toContain("Shop now: https://www.cactustail.com/product/high-cut-bikini");
     expect(caption).toContain("#CactusTailInc #Swim #DressesKimonos");
   });
 
   it("points Instagram at the bio link, since caption links aren't clickable there", () => {
     const caption = buildCaption(base, "instagram");
     expect(caption).not.toContain("https://");
-    expect(caption).toContain("$49.95 · Shop via the link in our bio, or at shopmiramuse.com");
+    expect(caption).toContain("$49.95 · Shop via the link in our bio, or at cactustail.com");
   });
 
   it("says 'From' when variants are priced differently, and copes with no price or description", () => {

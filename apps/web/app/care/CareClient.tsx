@@ -19,9 +19,9 @@ export default function CareClient({ products }: { products: ProductSummary[] })
       <p className="eyebrow mb-3">Care Assistant</p>
       <h1 className="font-serif text-4xl mb-6">Product Care</h1>
 
-      {products.length === 0 ? (
-        <p className="text-sm text-stone-500">No products in the catalogue yet.</p>
-      ) : (
+      <p className="text-stone-600 leading-relaxed mb-10">Leather, black denim, band tees and hardware last longer with a bit of care.</p>
+
+      {products.length > 0 && (
         <>
           <label className="text-sm block mb-2">Choose a product you own</label>
           <select value={productId} onChange={(e) => setProductId(e.target.value)} className="border border-stone-300 px-3 py-2 text-sm mb-10">
@@ -31,25 +31,25 @@ export default function CareClient({ products }: { products: ProductSummary[] })
               </option>
             ))}
           </select>
-
-          {product && (
-            <div className="space-y-8">
-              {careTopics.map((topic) => (
-                <div key={topic.title}>
-                  <h2 className="font-serif text-xl mb-2">{topic.title}</h2>
-                  <p className="text-sm text-stone-600 leading-relaxed">{topic.body}</p>
-                </div>
-              ))}
-              <div className="border-t border-stone-200 pt-6">
-                <p className="text-xs text-stone-500">
-                  This guidance is general. For product-specific instructions and warranty terms, see the Care and Warranty tabs on the{" "}
-                  {product.title} product page.
-                </p>
-              </div>
-            </div>
-          )}
         </>
       )}
+
+      <div className="space-y-8">
+        {careTopics.map((topic) => (
+          <div key={topic.title}>
+            <h2 className="font-serif text-xl mb-2">{topic.title}</h2>
+            <p className="text-sm text-stone-600 leading-relaxed">{topic.body}</p>
+          </div>
+        ))}
+        {product && (
+          <div className="border-t border-stone-200 pt-6">
+            <p className="text-xs text-stone-500">
+              This guidance is general. For product-specific instructions and warranty terms, see the Care and Warranty tabs on the{" "}
+              {product.title} product page.
+            </p>
+          </div>
+        )}
+      </div>
     </div>
   );
 }

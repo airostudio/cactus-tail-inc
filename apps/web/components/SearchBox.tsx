@@ -21,7 +21,7 @@ export default function SearchBox({ initialQuery = "" }: { initialQuery?: string
         name="q"
         value={value}
         onChange={(e) => setValue(e.target.value)}
-        placeholder="Search products…"
+        placeholder="Search jackets, tees, chains…"
         className="flex-1 border border-stone-300 px-3 py-2 text-sm"
         aria-label="Search products"
       />

@@ -27,7 +27,7 @@ export default function CompareClient({ products }: { products: ProductSummary[]
   return (
     <div className="container-page py-14">
       <h1 className="font-serif text-4xl mb-3">Compare Products</h1>
-      <p className="text-stone-500 mb-8 text-sm">Select up to 3 products.</p>
+      <p className="text-stone-500 mb-8 text-sm">Line up to 3 pieces side by side before you commit.</p>
 
       {products.length === 0 ? (
         <p className="text-sm text-stone-500">No products in the catalogue yet.</p>

@@ -79,7 +79,7 @@ export default function CartPage() {
 
       {ready && lines.length === 0 ? (
         <div className="text-center py-20">
-          <p className="text-stone-500 mb-6">Your cart is empty.</p>
+          <p className="text-stone-500 mb-6">Your cart is quiet. Time to make some noise.</p>
           <Link href="/shop" className="btn-primary">
             Continue Shopping
           </Link>

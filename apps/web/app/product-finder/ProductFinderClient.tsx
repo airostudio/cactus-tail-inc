@@ -9,11 +9,11 @@ import type { ProductSummary } from "@/lib/types";
 const questions = [
   {
     key: "shopping_for",
-    label: "What are you shopping for?",
+    label: "What are you gearing up with?",
     options: [
-      { value: "standard", label: "Apparel" },
-      { value: "accessory", label: "An accessory" },
-      { value: "care_product", label: "A care product" },
+      { value: "standard", label: "Clothing: tees, jackets and denim" },
+      { value: "accessory", label: "Accessories: chains, rings, belts and more" },
+      { value: "care_product", label: "Something to look after your gear" },
     ],
   },
   {
@@ -73,7 +73,7 @@ export default function ProductFinderClient({ products }: { products: ProductSum
   return (
     <div className="container-page py-14 max-w-3xl">
       <p className="eyebrow mb-3">Product Finder</p>
-      <h1 className="font-serif text-4xl mb-3">Let's find the right fit</h1>
+      <h1 className="font-serif text-4xl mb-3">Find your next favourite</h1>
       <p className="text-stone-500 text-sm mb-10">
         A few quick, non-invasive questions. Your answers are processed entirely on our server and are never sent to a third party.
       </p>

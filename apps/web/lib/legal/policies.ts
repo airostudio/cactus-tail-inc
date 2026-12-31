@@ -21,7 +21,7 @@
 /** The specifics a lawyer will ask for. Replace before launch — see README. */
 export const TRADING_ENTITY = {
   storeName: "Cactus Tail Inc",
-  website: "shopmiramuse.com",
+  website: "cactustail.com",
   /** Registered company/sole-trader name and ABN, once confirmed. */
   legalName: null as string | null,
   abn: null as string | null,
@@ -44,7 +44,7 @@ export interface PolicyDocument {
   sections: PolicySection[];
 }
 
-const UPDATED = "5 September 2026";
+const UPDATED = "31 December 2026";
 
 const RETURNS: PolicyDocument = {
   slug: "returns",
@@ -77,7 +77,7 @@ const RETURNS: PolicyDocument = {
       heading: "Items we can't accept back for change of mind",
       list: [
         "Earrings and other pierced jewellery, for hygiene reasons",
-        "Swimwear and underwear where the hygiene seal has been removed",
+        "Underwear and swimwear where the hygiene seal has been removed",
         "Personal care and cosmetic items that have been opened or used",
         "Items clearly marked as final sale at the time of purchase",
         "Gift cards",
@@ -201,7 +201,7 @@ const TERMS: PolicyDocument = {
     {
       heading: "Product descriptions and images",
       paragraphs: [
-        "We describe our products as accurately as we can, and much of the information and imagery comes from the suppliers who make them. Colours vary between screens, and handmade or naturally-dyed items vary between pieces. Measurements are approximate unless stated otherwise.",
+        "We describe our products as accurately as we can, and much of the information and imagery comes from the suppliers who make them. Colours vary between screens, and washed, distressed and leather items vary between pieces. Measurements are approximate unless stated otherwise.",
         "If an item you receive is materially different from how it was described, that's covered by the Returns & Refunds page and by your consumer rights.",
       ],
     },

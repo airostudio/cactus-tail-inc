@@ -100,7 +100,7 @@ export default async function ProductPage({ params }: Props) {
 
       {compatible.length > 0 && (
         <section className="mt-24">
-          <h2 className="font-serif text-3xl mb-8">Complete the Setup</h2>
+          <h2 className="font-serif text-3xl mb-8">Finish the Look</h2>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10">
             {compatible.map((p) => (
               <ProductCard key={p.id} product={p} />
