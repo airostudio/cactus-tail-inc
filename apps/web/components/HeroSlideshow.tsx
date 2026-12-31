@@ -8,6 +8,7 @@ import { useEffect, useState } from "react";
 const SLIDES = [
   { src: "/hero/cactus-tail-backstage.webp", alt: "Three men in black denim, leather and band tees standing backstage, the front one in a Cactus Tail Menswear shirt" },
   { src: "/hero/cactus-tail-studio.webp", alt: "Black and white photo of two men in a recording studio beside a guitar and amp, one in a Cactus Tail Menswear shirt" },
+  { src: "/hero/cactus-tail-garage.webp", alt: "Two men in black denim leaning against a classic muscle car outside a workshop, both in Cactus Tail Menswear shirts" },
 ];
 
 const HOLD_MS = 6000;
