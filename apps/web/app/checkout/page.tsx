@@ -248,7 +248,7 @@ function CheckoutFlow() {
             )}
 
             <p className="text-xs text-stone-500 mt-4">
-              You&rsquo;ll be taken to Stripe&rsquo;s secure payment page to enter your card details. Cactus Tail Inc
+              You&rsquo;ll be taken to Stripe&rsquo;s secure payment page to enter your card details. Desert Rebels
               never sees or stores your card number.
             </p>
           </div>

@@ -71,7 +71,7 @@ export async function commitAliExpressImport(
     description: staged.description,
     seo_title: staged.seoTitle,
     seo_desc: staged.seoDesc,
-    brand: staged.brand ?? "Cactus Tail Inc",
+    brand: staged.brand ?? "Desert Rebels",
     status: staged.publish ? "PUBLISHED" : "DRAFT",
   };
 

@@ -53,7 +53,7 @@ export default async function HomePage() {
       <section className="bg-ink-950 text-warm-50 py-24">
         <div className="container-page grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="eyebrow text-stone-400 mb-4">The Cactus Tail Journal</p>
+            <p className="eyebrow text-stone-400 mb-4">The Desert Rebels Journal</p>
             <h2 className="font-serif text-4xl mb-6 leading-tight">Stories of sound, style and gear that wears in.</h2>
             <p className="text-stone-300 leading-relaxed mb-8 max-w-md">
               What to wear, how to look after leather and denim, and the culture around the clothes.

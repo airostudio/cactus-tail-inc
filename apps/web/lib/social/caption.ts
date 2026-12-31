@@ -12,7 +12,7 @@ export interface CaptionInput {
   categoryNames: string[];
 }
 
-const BRAND_TAG = "#CactusTailInc";
+const BRAND_TAG = "#DesertRebels";
 const DESCRIPTION_LIMIT = 400;
 const MAX_CATEGORY_TAGS = 5;
 // Instagram's own limit is 2,200 characters.

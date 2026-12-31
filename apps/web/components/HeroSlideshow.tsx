@@ -8,20 +8,37 @@ import type { HeroBanner } from "@/lib/data/cms";
 // Photos live in public/hero/ (see public/hero/README.md). Each slide carries its own headline.
 const SLIDES = [
   {
-    src: "/hero/cactus-tail-backstage.webp",
-    alt: "Three men in black denim, leather and band tees standing backstage, the front one in a Cactus Tail Menswear shirt",
+    src: "/hero/desert-rebels-backstage.webp",
+    focus: "76% top",
+    alt: "Three men backstage in black denim, leather and band tees, the front one in a Desert Rebels shirt",
     headline: "Made for the Encore",
     body: "Black denim, leather and band tees that still look right long after the house lights come up.",
   },
   {
-    src: "/hero/cactus-tail-studio.webp",
-    alt: "Black and white photo of two men in a recording studio beside a guitar and amp, one in a Cactus Tail Menswear shirt",
+    src: "/hero/desert-rebels-highway.webp",
+    focus: "68% top",
+    alt: "Two men beside a motorcycle on a desert highway at sunset, one in a Desert Rebels shirt",
+    headline: "Chase the Sunset",
+    body: "Denim, suede and leather for open roads and late arrivals.",
+  },
+  {
+    src: "/hero/desert-rebels-studio.webp",
+    focus: "70% top",
+    alt: "Black and white photo of two men in a recording studio, one in an armchair wearing a Desert Rebels shirt",
     headline: "Loud by Nature",
     body: "Rock menswear and accessories for late sessions: leather jackets, worn-in tees, chains and rings.",
   },
   {
-    src: "/hero/cactus-tail-garage.webp",
-    alt: "Two men in black denim leaning against a classic muscle car outside a workshop, both in Cactus Tail Menswear shirts",
+    src: "/hero/desert-rebels-alley.webp",
+    focus: "78% top",
+    alt: "Three men walking down a wet, neon-lit street at night, the front one in a Desert Rebels shirt",
+    headline: "Own the Night",
+    body: "Washed tees, cargos, flannel and bombers for when the city switches on.",
+  },
+  {
+    src: "/hero/desert-rebels-garage.webp",
+    focus: "68% top",
+    alt: "Two men with a classic muscle car outside a desert workshop, one in a Desert Rebels shirt",
     headline: "Built for the Long Road",
     body: "Hard-wearing denim, boots and hardware. Rock menswear that only gets better with miles on it.",
   },
@@ -59,8 +76,8 @@ export default function HeroSlideshow({ banner }: { banner: HeroBanner }) {
             priority={i === 0}
             sizes="100vw"
             // Right of centre so narrow screens keep the lead model in frame.
-            className="object-cover object-[68%_top] transition-opacity ease-in-out"
-            style={{ transitionDuration: `${FADE_MS}ms`, opacity: i === activeIndex ? 1 : 0 }}
+            className="object-cover transition-opacity ease-in-out"
+            style={{ objectPosition: slide.focus, transitionDuration: `${FADE_MS}ms`, opacity: i === activeIndex ? 1 : 0 }}
           />
         ))}
       </div>

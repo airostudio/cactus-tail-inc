@@ -195,7 +195,7 @@ export default function PaymentsSettingsPage() {
             label="From address"
             ok={status.email.fromSet}
             envVar="EMAIL_FROM"
-            detail='e.g. "Cactus Tail Inc <orders@cactustail.com>" — the domain must be verified in Resend.'
+            detail='e.g. "Desert Rebels <orders@cactustail.com>" — the domain must be verified in Resend.'
           />
         </section>
       )}

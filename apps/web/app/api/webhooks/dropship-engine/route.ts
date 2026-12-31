@@ -194,7 +194,7 @@ async function notifyCustomerShipped(
   await getEmailProvider().sendTransactionalEmail({
     to: customerEmail,
     templateKey: "order-shipped",
-    subject: "Your Cactus Tail Inc order has shipped",
+    subject: "Your Desert Rebels order has shipped",
     data: { orderId: event.externalOrderId, orderReference: orderReference(event.externalOrderId), trackingNumber: event.trackingNumber, carrier: event.carrier, trackingUrl: event.trackingUrl },
   });
 }

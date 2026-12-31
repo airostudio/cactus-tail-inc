@@ -9,13 +9,13 @@ import { getFreeShippingNote } from "@/lib/data/settings";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Cactus Tail Inc — Rock Menswear & Accessories", template: "%s | Cactus Tail Inc" },
+  title: { default: "Desert Rebels — Rock Menswear & Accessories", template: "%s | Desert Rebels" },
   description: "Rock menswear and accessories: leather, black denim, band tees and hardware. Turn it up. Wear it in.",
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
-    siteName: "Cactus Tail Inc",
-    title: "Cactus Tail Inc — Rock Menswear & Accessories",
+    siteName: "Desert Rebels",
+    title: "Desert Rebels — Rock Menswear & Accessories",
     description: "Leather, black denim, band tees and hardware. Turn it up. Wear it in.",
   },
 };

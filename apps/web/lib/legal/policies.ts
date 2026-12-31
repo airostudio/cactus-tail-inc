@@ -20,7 +20,7 @@
 
 /** The specifics a lawyer will ask for. Replace before launch — see README. */
 export const TRADING_ENTITY = {
-  storeName: "Cactus Tail Inc",
+  storeName: "Desert Rebels",
   website: "cactustail.com",
   /** Registered company/sole-trader name and ABN, once confirmed. */
   legalName: null as string | null,

@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const handle = params.slug?.join("/");
   const category = handle ? await getCategoryByHandle(handle) : undefined;
   const title = category ? category.name : "Shop All";
-  return { title, description: category?.description ?? "Browse the full Cactus Tail Inc catalogue." };
+  return { title, description: category?.description ?? "Browse the full Desert Rebels catalogue." };
 }
 
 export default async function ShopPage({ params }: Props) {
@@ -22,7 +22,7 @@ export default async function ShopPage({ params }: Props) {
 
   if (!handle) {
     const products = await getAllProducts();
-    return <ShopGrid products={products} title="Shop All" description="Every product across the Cactus Tail Inc catalogue." />;
+    return <ShopGrid products={products} title="Shop All" description="Every product across the Desert Rebels catalogue." />;
   }
 
   const category = await getCategoryByHandle(handle);

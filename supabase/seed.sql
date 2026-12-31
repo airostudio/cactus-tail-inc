@@ -1,5 +1,5 @@
 -- ============================================================
--- Cactus Tail Inc — Demo seed data
+-- Desert Rebels — Demo seed data
 -- Run after supabase/schema.sql, e.g.:
 --   supabase db execute -f supabase/seed.sql
 --
@@ -21,15 +21,15 @@ declare
 begin
   -- ── Tenant ──────────────────────────────────────────────────
   insert into tenants (name, slug, is_active)
-  values ('Cactus Tail Inc Demo', 'beach-footprints-demo', true)
+  values ('Desert Rebels Demo', 'beach-footprints-demo', true)
   returning id into v_tenant_id;
 
   insert into tenant_settings (
     tenant_id, brand_name, base_currency, enabled_currencies, cookie_consent_enabled,
     seo_title_default, seo_desc_default
   ) values (
-    v_tenant_id, 'Cactus Tail Inc', 'USD', array['USD'], true,
-    'Cactus Tail Inc', 'Boho surf lifestyle — apparel and accessories for warm sand and salt air.'
+    v_tenant_id, 'Desert Rebels', 'USD', array['USD'], true,
+    'Desert Rebels', 'Boho surf lifestyle — apparel and accessories for warm sand and salt air.'
   );
 
   insert into tax_settings (tenant_id, mode, is_tax_inclusive, default_rate_bps)

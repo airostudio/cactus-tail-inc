@@ -1,5 +1,5 @@
 -- ============================================================
--- Cactus Tail Inc — Storage buckets
+-- Desert Rebels — Storage buckets
 -- Run after supabase/schema.sql, e.g.:
 --   supabase db execute -f supabase/storage.sql
 -- ============================================================

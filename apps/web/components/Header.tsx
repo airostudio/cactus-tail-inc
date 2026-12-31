@@ -39,7 +39,7 @@ export default function Header({ categories }: { categories: NavCategory[] }) {
           Menu
         </button>
 
-        <Link href="/" className="relative z-10 shrink-0 flex items-center text-ink-950" aria-label="Cactus Tail Inc home">
+        <Link href="/" className="relative z-10 shrink-0 flex items-center text-ink-950" aria-label="Desert Rebels home">
           <Logo markClassName="h-11 w-auto sm:h-12" wordClassName="h-8 w-auto sm:h-10" />
         </Link>
 

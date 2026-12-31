@@ -21,7 +21,7 @@ const staticColumns = [
     title: "About",
     links: [
       { label: "Our Story", href: "/about" },
-      { label: "The Cactus Tail Journal", href: "/journal" },
+      { label: "The Desert Rebels Journal", href: "/journal" },
       { label: "Terms & Conditions", href: "/legal/terms" },
       { label: "Privacy Policy", href: "/legal/privacy" },
       { label: "Product Finder", href: "/product-finder" },
@@ -66,7 +66,7 @@ export default function Footer({ categories, freeShippingNote }: { categories: N
       </div>
       <div className="border-t border-ink-800">
         <div className="container-page py-6 text-xs text-stone-500 flex flex-col sm:flex-row justify-between gap-2">
-          <p>© {new Date().getFullYear()} Cactus Tail Inc. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Desert Rebels. All rights reserved.</p>
           {freeShippingNote && <p>{freeShippingNote}</p>}
         </div>
       </div>

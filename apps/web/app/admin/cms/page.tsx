@@ -22,7 +22,7 @@ export default async function AdminCmsPage() {
         </div>
       </div>
       <div>
-        <p className="text-sm font-medium mb-3">The Cactus Tail Journal</p>
+        <p className="text-sm font-medium mb-3">The Desert Rebels Journal</p>
         <div className="space-y-2">
           {guides.map((g) => (
             <div key={g.slug} className="border border-stone-200 p-3 flex justify-between text-sm">
