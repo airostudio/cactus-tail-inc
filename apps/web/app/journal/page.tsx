@@ -4,7 +4,7 @@ import { getGuides } from "@/lib/data/guides";
 
 export const metadata: Metadata = {
   title: "The Cactus Tail Journal",
-  description: "Stories of style, texture, travel and the art of living beautifully, from Cactus Tail Inc.",
+  description: "Stories of sound, style and gear that wears in, from Cactus Tail Inc.",
 };
 export const dynamic = "force-dynamic";
 
@@ -16,7 +16,7 @@ export default async function JournalPage() {
       <header className="max-w-2xl mb-14">
         <p className="eyebrow mb-4">Cactus Tail Inc / Editorial</p>
         <h1 className="font-serif text-5xl sm:text-6xl mb-5">The Cactus Tail Journal</h1>
-        <p className="text-lg text-stone-600 leading-relaxed">Stories of style, texture, travel and the art of living beautifully.</p>
+        <p className="text-lg text-stone-600 leading-relaxed">Stories of sound, style and gear that wears in.</p>
       </header>
 
       {!featured ? (

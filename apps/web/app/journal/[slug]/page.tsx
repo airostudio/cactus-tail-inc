@@ -61,7 +61,7 @@ export default async function JournalStoryPage({ params }: Props) {
       <div className="max-w-2xl mx-auto text-[17px] leading-[1.8] text-stone-700">{renderMarkdown(story.content)}</div>
 
       <p className="max-w-2xl mx-auto mt-16 pt-8 border-t border-stone-200 text-center font-serif italic text-xl text-ink-900">
-        Find your muse. Wear your story.
+        Turn it up. Wear it in.
       </p>
 
       {more.length > 0 && (

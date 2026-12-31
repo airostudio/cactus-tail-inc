@@ -9,14 +9,14 @@ import { getFreeShippingNote } from "@/lib/data/settings";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Cactus Tail Inc — A little bohemian. Entirely you.", template: "%s | Cactus Tail Inc" },
-  description: "A women's fashion boutique inspired by the coast: flowing dresses, relaxed silhouettes and beautiful textures. Find your muse. Wear your story.",
+  title: { default: "Cactus Tail Inc — Rock Menswear & Accessories", template: "%s | Cactus Tail Inc" },
+  description: "Rock menswear and accessories: leather, black denim, band tees and hardware. Turn it up. Wear it in.",
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
     siteName: "Cactus Tail Inc",
-    title: "Cactus Tail Inc — A little bohemian. Entirely you.",
-    description: "A women's fashion boutique inspired by the coast. Find your muse. Wear your story.",
+    title: "Cactus Tail Inc — Rock Menswear & Accessories",
+    description: "Leather, black denim, band tees and hardware. Turn it up. Wear it in.",
   },
 };
 

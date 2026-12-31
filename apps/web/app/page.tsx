@@ -54,9 +54,9 @@ export default async function HomePage() {
         <div className="container-page grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <p className="eyebrow text-stone-400 mb-4">The Cactus Tail Journal</p>
-            <h2 className="font-serif text-4xl mb-6 leading-tight">Stories of style, texture, travel and the art of living beautifully.</h2>
+            <h2 className="font-serif text-4xl mb-6 leading-tight">Stories of sound, style and gear that wears in.</h2>
             <p className="text-stone-300 leading-relaxed mb-8 max-w-md">
-              Capsule wardrobes, fabric know-how, garment care and packing for the coast — practical advice with an eye for the beautiful details.
+              What to wear, how to look after leather and denim, and the culture around the clothes.
             </p>
             <Link href="/journal" className="btn-primary bg-warm-50 text-ink-950 hover:bg-stone-200">
               Read the Journal
@@ -90,12 +90,12 @@ export default async function HomePage() {
       <section className="border-t border-stone-200 py-16">
         <div className="container-page grid sm:grid-cols-3 gap-10 text-center">
           <div>
-            <p className="eyebrow mb-2">Pieces with Personality</p>
-            <p className="text-sm text-stone-500">Relaxed silhouettes, beautiful textures and considered details.</p>
+            <p className="eyebrow mb-2">Built with Attitude</p>
+            <p className="text-sm text-stone-500">Leather, black denim, band tees and hardware with character.</p>
           </div>
           <div>
-            <p className="eyebrow mb-2">Made to Wander</p>
-            <p className="text-sm text-stone-500">Built for sand, salt air and long days outdoors.</p>
+            <p className="eyebrow mb-2">Made to Wear In</p>
+            <p className="text-sm text-stone-500">Clothes that look better the more nights they have seen.</p>
           </div>
           <div>
             <p className="eyebrow mb-2">Easy Returns</p>

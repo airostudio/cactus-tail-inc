@@ -46,8 +46,8 @@ export default function Footer({ categories, freeShippingNote }: { categories: N
       <div className="container-page py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <LogoFull light className="mb-5 h-40 w-auto" />
-          <p className="text-sm text-stone-400 leading-relaxed max-w-xs">A little bohemian. A little beautiful. Entirely you.</p>
-          <p className="font-serif italic text-warm-100 mt-3">Find your muse. Wear your story.</p>
+          <p className="text-sm text-stone-400 leading-relaxed max-w-xs">Rock menswear and accessories. Leather, denim, band tees and hardware.</p>
+          <p className="font-serif italic text-warm-100 mt-3">Turn it up. Wear it in.</p>
         </div>
         {columns.map((col) => (
           <div key={col.title}>

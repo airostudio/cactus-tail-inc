@@ -4,10 +4,10 @@ import { useState } from "react";
 import type { ProductSummary } from "@/lib/types";
 
 const careTopics = [
-  { title: "Washing", body: "Hand wash or use a gentle machine cycle in cool water with a mild, fragrance-free detergent. Avoid bleach and harsh wringing." },
-  { title: "Drying", body: "Line dry out of direct sunlight where possible — sun and heat fade natural dyes and weathered fibres over time." },
-  { title: "Storage", body: "Store folded in a cool, dry place away from direct sunlight. Woven and straw pieces do best with a breathable dust bag." },
-  { title: "Salt & sand", body: "Rinse swimwear and woven accessories in fresh water after ocean use, and let sand dry fully before brushing it off." },
+  { title: "Washing", body: "Turn tees and denim inside out and wash cold with a mild detergent. Wash black denim sparingly and avoid bleach." },
+  { title: "Drying", body: "Line dry out of direct sunlight where possible. Heat and sun fade black fabric and crack printed graphics." },
+  { title: "Leather", body: "Don't machine wash leather. Wipe it with a damp cloth, let it dry away from heat and condition it now and then. Hang jackets on a wide hanger." },
+  { title: "Hardware", body: "Wipe chains, rings and buckles with a soft dry cloth after wear, and keep them somewhere dry." },
 ];
 
 export default function CareClient({ products }: { products: ProductSummary[] }) {

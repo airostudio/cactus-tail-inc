@@ -13,7 +13,7 @@ export const SEO_TITLE_TARGET_MIN = 50;
 export const SEO_DESC_MAX = 160;
 export const SEO_DESC_TARGET_MIN = 140;
 
-const SYSTEM_PROMPT = `You write search-engine snippets for an Australian coastal/beach lifestyle store.
+const SYSTEM_PROMPT = `You write search-engine snippets for an Australian rock menswear and accessories store.
 
 Write two things for the product given:
 1. "seoTitle" — a search-result title of ${SEO_TITLE_TARGET_MIN}-${SEO_TITLE_MAX} characters. Lead with the words a shopper would actually search for. No brand padding, no ALL CAPS, no exclamation marks, no keyword stuffing, no "Free Shipping"/"Hot Sale" marketplace noise.

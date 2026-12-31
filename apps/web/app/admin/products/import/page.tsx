@@ -359,7 +359,7 @@ export default function ProductImportPage() {
               onKeyDown={(e) => {
                 if (e.key === "Enter") openAliExpressSearch();
               }}
-              placeholder="e.g. woven beach bag"
+              placeholder="e.g. leather wallet"
               className="flex-1 border border-stone-300 px-3 py-2 text-sm"
             />
             <button className="btn-secondary whitespace-nowrap" onClick={openAliExpressSearch}>

@@ -4,112 +4,50 @@ import { renderMarkdown } from "@/lib/markdown";
 
 export const metadata: Metadata = {
   title: "Our Story",
-  description: "A little bohemian. A little beautiful. Entirely you. A women's fashion boutique inspired by the coast and the art of being yourself.",
+  description: "Rock menswear and accessories for men who dress like the music they play loud.",
 };
 
 // Written without claims about founders, manufacturing, certifications or company history — add
 // those here once they're established, not before.
-const STORY = `Somewhere between the freedom of the coastline and the romance of a life less ordinary, you'll find Cactus Tail Inc.
+const STORY = `Cactus Tail Inc is rock menswear and accessories for men who dress like the music they play loud.
 
-A women's fashion boutique inspired by sun-drenched days, beautiful textures, creative spirits and the effortless confidence of dressing for yourself.
+Leather jackets. Black denim. Band tees worn soft. Boots, chains and rings.
 
-We believe fashion should feel personal. Not dictated by passing trends or confined to a particular age, occasion or expectation.
+We believe style should look lived in. Not precious, not polished to death, and never dictated by whatever is trending this week.
 
-Simply beautiful pieces that allow you to move through life feeling comfortable, confident and unmistakably yourself.
+## Rooted in rock and roll
 
-## Our roots are bohemian. Our spirit is timeless.
+Rock style has always been about more than a leather jacket.
 
-Bohemian fashion has always been about more than flowing dresses, earthy colours and delicate details.
+It's an attitude: do it your own way, turn it up and don't apologise for it.
 
-At its heart, it's an expression of individuality.
+It comes from rehearsal rooms and backstage corridors, garages and long drives, late sessions and early finishes.
 
-A celebration of artistry, discovery, unconventional beauty and the freedom to choose your own path.
+That is what Cactus Tail Inc is built on.
 
-Those are the foundations of Cactus Tail Inc.
+## A wardrobe for the road
 
-We love the relaxed elegance of coastal living. The character of natural textures. The romance of a beautiful print. The way a thoughtfully chosen garment can feel both effortless and extraordinary.
+We think about clothes that keep up.
 
-Our style brings together the relaxed soul of bohemian fashion with a more contemporary, refined sensibility.
+From the workshop to the show. From a day on the road to a night that runs long.
 
-Never overly complicated. Never trying too hard.
+The pieces are simple and they work together: a good jacket, dark denim, a few tees you reach for first and hardware that finishes the job.
 
-Just pieces with personality, made to become part of your story.
+> The best gear looks better with miles on it.
 
-## A wardrobe inspired by living
+## For the man who does it his way
 
-We imagine clothing that travels with you.
+There's no uniform and no rulebook.
 
-From slow Sunday mornings to spontaneous coastal escapes. From barefoot afternoons to evenings filled with conversation, laughter and somewhere beautiful to be.
+Maybe you play in a band. Maybe you fix engines, pull beers or sit behind a desk until it's time to leave. If the music is loud and the clothes feel like your own, you're in the right place.
 
-Our collections are guided by softness, movement, colour and versatility.
+## Look after your gear
 
-Flowing dresses, relaxed silhouettes, considered details and accessories that bring an outfit to life.
+Buy what you'll wear, learn what it's made of and take care of it.
 
-We believe the best wardrobes aren't built overnight. They evolve naturally, bringing together old favourites, unexpected discoveries and pieces that simply make you feel wonderful.
+Through **[The Cactus Tail Journal](/journal)** we'll cover style, care and the culture around the clothes.
 
-We encourage buying thoughtfully, understanding fabrics and caring for the clothes you love.
-
-Because great personal style isn't about having more.
-
-> It's about finding what feels right.
-
-## Inspired by women who live beautifully
-
-Our muse isn't one particular woman.
-
-She's the woman who follows her curiosity. Who appreciates beautiful things but never lets them define her. Who might feel at home by the ocean, in a bustling city or somewhere entirely new.
-
-She's independent, expressive, creative and comfortable doing things her own way.
-
-Some days she's dressed in beautiful linen and simple sandals.
-
-Other days she's wearing a romantic print, statement jewellery and a little more confidence than yesterday.
-
-She doesn't dress for the expectations of others.
-
-She dresses for the life she's creating.
-
-And that's what makes her our muse.
-
-## More than a boutique
-
-Cactus Tail Inc is also a place for ideas, inspiration and discovery.
-
-Through **[The Cactus Tail Journal](/journal)**, we explore the details that make fashion and everyday living more interesting.
-
-From understanding fabrics and caring for favourite garments to building a thoughtful wardrobe and discovering the art of effortless travel.
-
-We appreciate independent fashion storytelling and creative publications such as *Alice.D Magazine*, whose exploration of fashion, art and culture reflects the kind of individuality and creative curiosity we admire.
-
-Our journal brings that spirit of thoughtful discovery into our own world — with practical advice, considered perspectives and an appreciation for the beautiful details.
-
-Because personal style is shaped by more than the clothes we wear.
-
-It's influenced by the places we visit, the people we meet, the cultures we discover and the experiences we carry with us.
-
-## The beauty of being yourself
-
-We don't believe women need to fit into a particular style to feel beautiful.
-
-Whether you're drawn to soft neutrals, rich earthy tones, romantic florals or something wonderfully unexpected, there's room to make bohemian fashion your own.
-
-Wear the dress.
-
-Mix the textures.
-
-Choose the unexpected accessory.
-
-Travel somewhere new.
-
-And never underestimate the beauty of feeling comfortable in your own skin.
-
-**Cactus Tail Inc is for the free-spirited, the quietly confident, the curious and the beautifully individual.**
-
-Rooted in bohemian freedom.
-
-Inspired by the coast.
-
-Designed around the art of being you.`;
+**Cactus Tail Inc is for the loud, the quietly confident and everyone who would rather wear something in than throw it out.**`;
 
 export default function AboutPage() {
   return (
@@ -117,7 +55,7 @@ export default function AboutPage() {
       <header className="max-w-2xl mx-auto text-center mb-14">
         <p className="eyebrow mb-5">Our Story</p>
         <h1 className="font-serif text-5xl sm:text-6xl mb-6">Cactus Tail Inc</h1>
-        <p className="font-serif italic text-xl sm:text-2xl text-stone-600">A little bohemian. A little beautiful. Entirely you.</p>
+        <p className="font-serif italic text-xl sm:text-2xl text-stone-600">Loud by nature. Built for the long road.</p>
         <div className="mx-auto mt-10 h-px w-16 bg-accent" aria-hidden />
       </header>
 
@@ -125,7 +63,7 @@ export default function AboutPage() {
 
       <div className="max-w-2xl mx-auto mt-16 pt-10 border-t border-stone-200 text-center">
         <p className="font-serif text-3xl mb-3">Welcome to Cactus Tail Inc.</p>
-        <p className="font-serif italic text-xl text-stone-600 mb-10">Find your muse. Wear your story.</p>
+        <p className="font-serif italic text-xl text-stone-600 mb-10">Turn it up. Wear it in.</p>
         <div className="flex flex-wrap justify-center gap-3">
           <Link href="/shop" className="btn-primary">
             Shop the collection
