@@ -1,6 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
 import CategoryCard from "@/components/CategoryCard";
-import HeroSlideshow from "@/components/HeroSlideshow";
 import ProductCard from "@/components/ProductCard";
 import { getFeatureCategories } from "@/lib/data/categories";
 import { getProductsByCategory } from "@/lib/data/products";
@@ -23,7 +23,15 @@ export default async function HomePage() {
   return (
     <div>
       <section className="relative h-[85vh] min-h-[560px] flex items-end overflow-hidden">
-        <HeroSlideshow />
+        {/* Positioned right of centre so narrow screens keep the lead model in frame. */}
+        <Image
+          src="/hero/cactus-tail-hero.webp"
+          alt="Three men in black denim, leather and band tees standing backstage, the front one in a Cactus Tail Menswear shirt"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[68%_top]"
+        />
         <div className="absolute inset-0 bg-gradient-to-t from-ink-950/90 via-ink-950/20 to-transparent" />
         <div className="container-page relative pb-16 sm:pb-24 text-warm-50">
           <p className="eyebrow text-stone-300 mb-4">Cactus Tail Inc</p>
